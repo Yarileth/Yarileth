@@ -48,7 +48,7 @@ Soy una profesional de tecnología con una sólida trayectoria en aseguramiento 
 
 ## 📫 Dónde encontrarme
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/yariletoropeza)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)]([https://linkedin.com/in/yariletoropeza](https://www.linkedin.com/in/yarileth-oropeza-calatayud-7357a685/))
 ---
 
 *En constante evolución, aprendiendo y construyendo cada día. 🌱*
